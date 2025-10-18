@@ -1,0 +1,32 @@
+/*
+Theme Name: RoseShop
+Theme URI: https://github.com/mdjalalsk/roseshop
+Description: RoseShop is a modern WordPress FSE theme with grid-based layouts. Complete customization through blocks - headers, footers, templates, global styles. Features responsive design, block patterns, WooCommerce support, accessibility compliance. Perfect for portfolios, stores, and business sites.
+Author: Md Jalal Sk
+Author URI: https://github.com/mdjalalsk
+Tags: full-site-editing, block-patterns,blog
+Text Domain: roseshop
+Requires PHP: 7.4
+Tested up to: 6.8
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Copyright: 2025 Md Jalal Sk
+*/
+
+/* Styles intended only for the front.*/
+html {
+	scroll-behavior: smooth;
+}
+
+@media screen and (prefers-reduced-motion: reduce) {
+
+	html {
+		scroll-behavior: auto;
+	}
+}
+
+body {
+	-moz-osx-font-smoothing: grayscale;
+	-webkit-font-smoothing: antialiased;
+}
